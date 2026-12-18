@@ -80,6 +80,10 @@ Every feature traces back to a finding:
 | AI billing assistant | 45 minutes per denial to research and fix | Journey map (billing lead) |
 | Patient education engine | Only 20% of adults have high insurance literacy | Industry research |
 
+## Demo
+
+A 19-minute walkthrough of ClaimFlow: [demo/ClaimFlow-Demo.mp4](demo/ClaimFlow-Demo.mp4) (open the file and choose **View raw** to download it).
+
 ## Tech at a glance
 
 React front end · Supabase (PostgreSQL, Auth, Realtime, Edge Functions) · row-level security for tenant isolation · Anthropic Claude for the AI assistants · FHIR, NPPES, ICD-10, RxNorm and Optum / Change Healthcare eligibility (sandbox) integrations
@@ -91,17 +95,23 @@ See [04 Technical architecture](docs/04-technical-architecture.md) for the full 
 ```
 claimflow/
 ├── README.md                       this overview
+├── demo/
+│   └── ClaimFlow-Demo.mp4          19-minute product walkthrough
 ├── docs/
 │   ├── 01-discovery-and-analysis.md
 │   ├── 02-product-strategy.md
 │   ├── 03-requirements-and-design.md
 │   ├── 04-technical-architecture.md
 │   ├── 05-metrics-and-roadmap.md
-│   └── ClaimFlow-PRD.pdf           full product requirements document (51 pages)
+│   ├── ClaimFlow-PRD.pdf           full product requirements document (51 pages)
+│   ├── ClaimFlow-PRD.docx          the same PRD in Word
+│   └── drafts/
+│       └── ClaimFlow-PRD-first-draft-2026-03-31.pdf
 ├── diagrams/
 │   ├── analysis/                   systems thinking diagrams
 │   └── process/                    current-state process flows
 └── presentations/
+    ├── ClaimFlow-Early-Pitch.pdf   first pitch deck (10 slides)
     ├── ClaimFlow-Sales-Pitch.pptx
     └── ClaimFlow-Technical-Pitch.pptx
 ```
